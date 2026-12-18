@@ -1,0 +1,174 @@
+{
+  "app": "Bless Icons",
+  "updated": "2026-12-19",
+  "contact": "batuhandeveci.bd@gmail.com",
+  "common": [
+    "deletion",
+    "children",
+    "changes"
+  ],
+  "tr": {
+    "lead": "Bless Icons, Android için bir simge paketidir. İnternet izni yoktur, bu yüzden kendi başına hiçbir yere veri gönderemez. Bir sunucumuz yoktur ve hakkında bilgi toplamayız.",
+    "short": [
+      [
+        "Hesap yok",
+        "Kayıt olman ya da giriş yapman gerekmez."
+      ],
+      [
+        "Reklam ve takip yok",
+        "Reklam ya da takip aracı kullanmayız."
+      ],
+      [
+        "İzin istemez",
+        "İnternet, konum, kişiler ya da dosyalar için izin istemez."
+      ],
+      [
+        "Favorilerin telefonunda",
+        "Seçtiğin favoriler yalnızca telefonunda saklanır."
+      ]
+    ],
+    "out": [
+      {
+        "what": "Destek e-postası",
+        "to": "Bize, e-posta uygulaman ve Gmail üzerinden",
+        "text": "Destek'e dokunursan e-posta uygulaman açılır; konu satırında uygulamanın adı ve sürümü yazar. Göndermeden önce değiştirebilirsin. Gönderirsen e-posta adresin ve yazdıkların bize ulaşır. Sen göndermedikçe hiçbir şey gitmez."
+      },
+      {
+        "what": "Kaydettiğin simgeler",
+        "to": "Seçtiğin yere",
+        "text": "Bir simgeyi PNG olarak kaydederken yerini telefonunun dosya seçicisinde sen belirlersin. Google Drive gibi bir bulut klasörü seçersen resmi o uygulama yükler ve onun koşulları geçerli olur. Dosyada yalnızca simgenin resmi vardır."
+      },
+      {
+        "what": "Simge paketini uygulama",
+        "to": "Telefonundaki ana ekran uygulaması",
+        "text": "“Şimdi uygula”ya basarsan ana ekran uygulamana yalnızca bu paketin kimliği iletilir. Bu istek telefonun içinde kalır."
+      },
+      {
+        "what": "İndirme ve güncelleme",
+        "to": "Google Play",
+        "text": "Uygulamayı Google Play'den indirirsen indirme ve güncelleme işini Google yürütür. Google bize toplu indirme sayılarını, telefonunda kullanım ve teşhis bilgisi paylaşımı açıksa hata raporlarını da gösterir. Hata raporunda telefon modeli ve Android sürümü gibi teknik bilgiler bulunur; adın ya da e-postan bulunmaz. Google'ın bunları ne kadar sakladığı [kendi gizlilik politikasında](https://policies.google.com/privacy) yazar."
+      }
+    ],
+    "out_note": "Bunların dışında telefonundan veri çıkmaz. Hiçbir verini satmayız.",
+    "perms": [
+      {
+        "what": "İzin yok",
+        "text": "Bless Icons hiçbir Android izni istemez. Simgelerin hepsi uygulamanın içindedir, bu yüzden internete de ihtiyacı yoktur."
+      },
+      {
+        "what": "Ana ekran uygulaman",
+        "text": "“Paketi uygula” sayfası sana doğru adımları göstermek için hangi ana ekran uygulamasını kullandığına bakar. Samsung telefonlarda Good Lock'un kurulu olup olmadığını da kontrol eder. Bu bilgiler saklanmaz ve telefondan çıkmaz. Yüklü uygulamalarının listesini okumaz."
+      }
+    ],
+    "kept": [
+      {
+        "what": "Favorilerin",
+        "text": "Favorilere eklediğin simgeler. İstediğin zaman favorilerden çıkarabilirsin."
+      },
+      {
+        "what": "Arama",
+        "text": "Yazdıkların yalnızca paketteki simgeleri bulmak için telefonda kullanılır. Uygulamaya döndüğünde kaldığın yeri bulman için Android bunları kısa süre tutabilir; kalıcı olarak saklanmaz."
+      },
+      {
+        "what": "Kaydettiğin PNG dosyaları",
+        "text": "Seçtiğin klasörde durur ve uygulamayı kaldırınca silinmez. Bulunduğu yerden kendin silebilirsin."
+      }
+    ],
+    "more": [
+      {
+        "title": "Yedekleme",
+        "text": "Favorilerin Google hesabındaki cihaz yedeğine girmez ve yeni telefona aktarılmaz. Uygulamayı kaldırırsan favorilerin geri gelmez."
+      },
+      {
+        "title": "Güvenlik",
+        "text": "İnternet izni olmadığı için uygulama hiçbir sunucuya bağlanamaz. Favorilerin uygulamanın kendi özel alanında durur; diğer uygulamalar bu alanı okuyamaz."
+      },
+      {
+        "title": "Hakların",
+        "text": "Kişisel verilerle ilgili yasalardan (KVKK ve GDPR gibi) doğan haklarını kullanmak ya da soru sormak için aşağıdaki adrese yazabilirsin. Bizde yalnızca bize gönderdiğin e-postalar bulunur."
+      }
+    ]
+  },
+  "en": {
+    "lead": "Bless Icons is an icon pack for Android. It has no internet permission, so it cannot send data anywhere by itself. We run no servers and do not collect information about you.",
+    "short": [
+      [
+        "No account",
+        "There is nothing to sign up for or sign in to."
+      ],
+      [
+        "No ads, no tracking",
+        "We use no advertising or tracking tools."
+      ],
+      [
+        "No permissions",
+        "It does not ask for internet, location, contacts or files."
+      ],
+      [
+        "Favorites stay on your phone",
+        "The favorites you pick are kept only on your phone."
+      ]
+    ],
+    "out": [
+      {
+        "what": "Support email",
+        "to": "Us, through your email app and Gmail",
+        "text": "If you tap Support, your email app opens with the app's name and version in the subject line. You can change it before sending. If you send it, your email address and what you wrote reach us. Nothing goes out unless you send it."
+      },
+      {
+        "what": "Icons you save",
+        "to": "The place you choose",
+        "text": "When you save an icon as a PNG, you choose where in your phone's file picker. If you choose a cloud folder such as Google Drive, that app uploads the picture and its terms apply. The file contains only the picture of the icon."
+      },
+      {
+        "what": "Applying the icon pack",
+        "to": "The home screen app on your phone",
+        "text": "If you tap “Apply now”, only the ID of this icon pack is passed to your home screen app. This request stays inside the phone."
+      },
+      {
+        "what": "Download and updates",
+        "to": "Google Play",
+        "text": "If you get the app from Google Play, Google handles the download and updates. Google shows us total download numbers and, if your phone is set to share usage and diagnostics, crash reports too. A crash report has technical details such as the phone model and Android version; it does not have your name or email address. How long Google keeps these is in [its own privacy policy](https://policies.google.com/privacy)."
+      }
+    ],
+    "out_note": "Apart from these, no data leaves your phone. We do not sell any of your data.",
+    "perms": [
+      {
+        "what": "No permissions",
+        "text": "Bless Icons does not ask for any Android permission. All the icons are inside the app, so it does not need the internet either."
+      },
+      {
+        "what": "Your home screen app",
+        "text": "To show you the right steps, the “Apply the pack” page checks which home screen app you use and, on Samsung phones, whether Good Lock is installed. This is not stored and does not leave the phone. It does not read the list of your installed apps."
+      }
+    ],
+    "kept": [
+      {
+        "what": "Your favorites",
+        "text": "The icons you added to favorites. You can remove them from favorites at any time."
+      },
+      {
+        "what": "Search",
+        "text": "What you type is used on the phone, only to find icons in the pack. Android may hold it for a short time so that you find your place when you return to the app; it is not stored permanently."
+      },
+      {
+        "what": "PNG files you saved",
+        "text": "These stay in the folder you chose and are not deleted when you uninstall the app. You can delete them from there yourself."
+      }
+    ],
+    "more": [
+      {
+        "title": "Backup",
+        "text": "Your favorites are not part of the device backup in your Google account and are not carried over to a new phone. If you uninstall the app, your favorites do not come back."
+      },
+      {
+        "title": "Security",
+        "text": "Without the internet permission, the app cannot connect to any server. Your favorites are in the app's own private storage, which other apps cannot read."
+      },
+      {
+        "title": "Your rights",
+        "text": "To use your rights under data protection laws (such as the GDPR and Turkey's KVKK) or to ask a question, write to the address below. All we have is the emails you sent us."
+      }
+    ]
+  }
+}

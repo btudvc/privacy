@@ -5,6 +5,7 @@ Bütün uygulamalarımın gizlilik sayfaları burada, hepsi aynı kalıpta. Yay�
 | Uygulama | Adres |
 |---|---|
 | Bless UI | https://btudvc.github.io/privacy/blessui/ |
+| Bless Icons | https://btudvc.github.io/privacy/blessicons/ |
 
 ## Yeni uygulama eklemek
 
