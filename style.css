@@ -1,0 +1,34 @@
+/* One look for every app's privacy page. No fonts, scripts or pictures from elsewhere. */
+:root { --bg:#f2f2f7; --card:#fff; --ink:#1b1b1d; --soft:#62626a; --line:#e4e4ea; --link:#0a58ca; --on:#1b1b1d; --on-ink:#fff; }
+@media (prefers-color-scheme: dark) { :root { --bg:#000; --card:#1a1a1c; --ink:#f2f2f7; --soft:#a5a5ad; --line:#2d2d31; --link:#7db4ff; --on:#f2f2f7; --on-ink:#111; } }
+* { box-sizing:border-box; margin:0 }
+html { -webkit-text-size-adjust:100% }
+body { font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); padding:28px 16px 72px }
+main, nav { max-width:760px; margin:0 auto }
+/* A link to one language (#tr) still opens at the top, with the language switch in sight. */
+main { scroll-margin-top:200px }
+a { color:var(--link) }
+nav { display:flex; justify-content:flex-end; margin-bottom:20px }
+nav div { display:flex; background:var(--card); border-radius:999px; padding:4px }
+nav a { color:var(--soft); text-decoration:none; padding:8px 16px; border-radius:999px; font-size:14px; font-weight:600 }
+nav a[aria-current] { background:var(--on); color:var(--on-ink) }
+header { display:flex; align-items:center; gap:16px; margin-bottom:20px }
+header img { width:64px; height:64px; border-radius:16px; border:1px solid var(--line); flex:none }
+h1 { font-size:28px; line-height:1.2; letter-spacing:-.02em; font-weight:680 }
+.date { color:var(--soft); font-size:14px; margin-top:4px }
+.lead { font-size:18px; margin:0 0 20px }
+h2 { font-size:20px; letter-spacing:-.01em; margin:36px 4px 12px }
+.card { background:var(--card); border-radius:20px; padding:4px 20px }
+.row { padding:16px 0; border-bottom:1px solid var(--line) }
+.row:last-child { border-bottom:0 }
+.row h3 { font-size:16px; font-weight:650 }
+.row p { color:var(--soft); margin-top:4px }
+.row .to { color:var(--ink) }
+.short { display:grid; grid-template-columns:repeat(2,1fr); gap:12px }
+.short div { background:var(--card); border-radius:20px; padding:16px 20px }
+.short b { display:block } .short span { color:var(--soft); font-size:15px }
+.text p { padding:16px 0 } .note { color:var(--soft); font-size:14px; margin:10px 4px 0 }
+footer { color:var(--soft); font-size:14px; margin:36px 4px 0 }
+[lang] + [lang].other { margin-top:72px }
+@media (max-width:520px) { .short { grid-template-columns:1fr } h1 { font-size:24px } .card, .short div { border-radius:18px; padding-left:16px; padding-right:16px } }
+@media print { body { background:#fff; padding:0 } nav { display:none } .card, .short div { border:1px solid #ddd } }

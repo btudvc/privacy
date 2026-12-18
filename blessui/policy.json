@@ -1,0 +1,218 @@
+{
+  "app": "Bless UI",
+  "updated": "2026-12-19",
+  "contact": "batuhandeveci.bd@gmail.com",
+  "common": [
+    "security",
+    "deletion",
+    "rights",
+    "children",
+    "changes"
+  ],
+  "tr": {
+    "lead": "Bless UI, Android için bir ana ekran uygulamasıdır. Bir sunucumuz yoktur; hakkında bilgi toplamayız ve telefonundaki veriler bize gönderilmez. Bazı özellikler başka hizmetleri kullanır; hangileri olduğunu aşağıda bulabilirsin.",
+    "short": [
+      [
+        "Hesap yok",
+        "Kayıt olman ya da giriş yapman gerekmez."
+      ],
+      [
+        "Reklam ve takip yok",
+        "Reklam ya da takip aracı kullanmayız."
+      ],
+      [
+        "Veriler bize gelmez",
+        "Düzenin, alışkanlıkların ve ayarların telefonunda saklanır."
+      ],
+      [
+        "İzinler isteğe bağlı",
+        "Bir izni vermezsen yalnızca ona bağlı özellik çalışmaz."
+      ]
+    ],
+    "out": [
+      {
+        "what": "Hava durumu",
+        "to": "Norveç Meteoroloji Enstitüsü (MET Norway)",
+        "text": "Konum iznini verirsen konumun yaklaşık 1 km'ye yuvarlanır ve hava tahmini almak için gönderilir. Bu, ana ekranı ya da Bless UI widget'larını kullandığın sürece kendiliğinden, çoğu yerde en çok üç saatte bir, Kuzey Avrupa'da en çok yarım saatte bir yapılır; başka bir yere gidersen daha erken. Her internet bağlantısında olduğu gibi IP adresin de servise ulaşır. Adın, hesabın ya da telefonunun modeli gönderilmez. Enstitü, IP adresini ve koordinatı kayıtlarında tuttuğunu ([şartlar](https://docs.api.met.no/doc/TermsOfService)), hava durumu sitelerinde IP adreslerini en çok 90 gün sakladığını ([gizlilik](https://www.met.no/en/About-us/privacy)) belirtiyor. Durdurmak için konum iznini kapatman yeterlidir. 1.47 ve daha eski sürümler tahmini aynı şekilde Open-Meteo'dan alır."
+      },
+      {
+        "what": "İlçe adı",
+        "to": "Telefonunun konum adı hizmeti (çoğu telefonda Google)",
+        "text": "Hava durumunda ilçenin adını yazabilmek için yaklaşık konumun telefonunun konum adı hizmetine sorulur."
+      },
+      {
+        "what": "Sesli arama",
+        "to": "Telefonunun konuşma tanıma hizmeti (çoğu telefonda Google)",
+        "text": "Mikrofona dokunduğunda konuşman yazıya çevrilmek üzere bu hizmete gider. Bless UI sesini kaydetmez ve saklamaz; yalnızca çıkan yazıyı aramada kullanır. Mikrofon iznini vermezsen ya da telefonunda bu hizmet yoksa telefonunun kendi sesli araması açılır."
+      },
+      {
+        "what": "Arama",
+        "to": "Telefonunun web arama uygulaması ya da tarayıcındaki Google araması",
+        "text": "Web sonucunu seçersen ya da başka sonuç yokken klavyedeki arama tuşuna basarsan yazdıkların açılan uygulamaya ya da sayfaya aktarılır. Ayarlarda aramayı seçersen yazdıkların telefonunun Ayarlar uygulamasına aktarılır. Bunları yapmazsan yazdıkların hiçbir yere gönderilmez."
+      },
+      {
+        "what": "Satın alma ve puanlama",
+        "to": "Google Play",
+        "text": "Bless UI Pro'nun ödemesini Google Play alır; kart bilgini, adını ya da e-postanı görmeyiz. Uygulama Play'e Pro'nun fiyatını ve alınıp alınmadığını sorar, satın almayı onaylar ve cevabı telefonunda tutar. Google'ın uygulamadaki ödeme bileşeni, telefon modeli, dil ve ülke gibi teknik bilgileri Google'a gönderebilir. Play'in puanlama penceresini de Google gösterir."
+      }
+    ],
+    "out_note": "Bu hizmetlerin kendi gizlilik politikaları geçerlidir. Bunların ve aşağıda anlatılan yedeklemenin dışında Bless UI telefonundan veri göndermez. Hiçbir verini satmayız.",
+    "perms": [
+      {
+        "what": "Yaklaşık konum",
+        "text": "Hava durumu için. Kesin konum istenmez."
+      },
+      {
+        "what": "Takvim",
+        "text": "Etkinliklerini saat ve takvim widget'larında ve ana ekranın altındaki küçük kartlarda göstermek için okunur. Telefondan çıkmaz."
+      },
+      {
+        "what": "Kişiler",
+        "text": "Aramada kişileri adlarıyla bulmak için okunur. Telefondan çıkmaz."
+      },
+      {
+        "what": "Mikrofon",
+        "text": "Yalnızca sesli arama için, sen dokunduğunda kullanılır."
+      },
+      {
+        "what": "Bildirim erişimi",
+        "text": "Çalan şarkıyı, süren işleri (zamanlayıcı, arama, yol tarifi), yeni bildirimleri ve simgelerdeki rozetleri göstermek için telefonda okunur. Bir bildirimi karttan yanıtlarsan ya da düğmesine basarsan bu, bildirimi gönderen uygulamaya iletilir. Bildirimlerin içeriği saklanmaz ve bize gönderilmez; yalnızca son çalan şarkı ve müzik çalan ya da süren işi olan uygulamanın en son ne zaman kullanıldığı telefonda tutulur."
+      },
+      {
+        "what": "Yüklü uygulamalar",
+        "text": "Bir ana ekranın işi uygulamalarını göstermek ve açmaktır; bunun için yüklü uygulamaların listesini ve sundukları kısayolları okur. Kısayollar bir sohbetin ya da kişinin adını içerebilir. Bunlar telefondan çıkmaz; yalnızca ana ekrana eklediğin kısayollar düzeninle birlikte saklanır. Bu izin kurulumla gelir ve ayrıca sorulmaz; diğerleri isteğe bağlıdır."
+      }
+    ],
+    "kept": [
+      {
+        "what": "Düzenin ve ayarların",
+        "text": "Ana ekranın, klasörlerin, gizlediğin uygulamalar, uygulamalara verdiğin adlar, seçtiğin şehirler, görünüm ayarların ve uygulamanın çalışması için gereken kayıtlar (hangi ipuçlarını gördüğün, Pro'nun alınıp alınmadığı gibi). Eski sürümlerde not ve geri sayım widget'larına yazdıkların da burada durur."
+      },
+      {
+        "what": "Uygulama alışkanlıkların",
+        "text": "Bless UI'dan hangi uygulamaları, ne sıklıkta, günün hangi saatlerinde ve en son ne zaman açtığın. Sık kullandıklarını öne çıkarmak ve uzun süredir açmadıklarını göstermek için. Telefonun genel kullanım kayıtlarına erişmez."
+      },
+      {
+        "what": "Bluetooth cihazların",
+        "text": "Bağlanan bir cihazın araba mı kulaklık mı olduğunu söylersen cihazın adı ve cevabın saklanır. Listeden istediğin zaman silebilirsin."
+      },
+      {
+        "what": "Seçtiğin resimler",
+        "text": "Bless UI içinden seçtiğin duvar kağıdının ve fotoğraf widget'ına eklediğin resimlerin birer kopyası."
+      },
+      {
+        "what": "Son bilgiler",
+        "text": "En son bulunduğun iki yerin (örneğin ev ve iş) hava tahmini, yuvarlanmış konumu ve ilçe adı; en son çalan şarkının adı, sanatçısı ve uygulaması. Yenisi gelince eskisinin yerini alır."
+      }
+    ],
+    "more": [
+      {
+        "title": "Yedekleme",
+        "text": "Android'in kendi yedeklemesi açıksa düzenin, ayarların, uygulama alışkanlıkların, Bluetooth cihazlarının adları ve duvar kağıdının kopyası Google hesabındaki cihaz yedeğine girebilir; yeni bir telefona doğrudan aktarımda da taşınabilir. Hava durumu, son şarkı ve fotoğraf widget'ındaki resimler bu yedeğe girmez. Bless UI ayarlarındaki yedekle düzenini ve ayarlarını (Bluetooth cihazlarının adları dahil) kendi seçtiğin yere bir dosya olarak kaydedebilirsin; bu dosya bize gelmez. Uygulamayı kaldırmak bu yedekleri silmez: Google hesabındaki yedeği Google'ın yedekleme ayarlarından, kaydettiğin dosyayı da bulunduğu yerden silebilirsin."
+      }
+    ]
+  },
+  "en": {
+    "lead": "Bless UI is a home screen app for Android. We run no servers, we do not collect information about you, and the data on your phone is not sent to us. Some features use other services, which are listed below.",
+    "short": [
+      [
+        "No account",
+        "There is nothing to sign up for or sign in to."
+      ],
+      [
+        "No ads, no tracking",
+        "We use no advertising or tracking tools."
+      ],
+      [
+        "Your data does not come to us",
+        "Your layout, habits and settings are kept on your phone."
+      ],
+      [
+        "Permissions are optional",
+        "If you do not give a permission, only the feature that needs it will not work."
+      ]
+    ],
+    "out": [
+      {
+        "what": "Weather",
+        "to": "The Norwegian Meteorological Institute (MET Norway)",
+        "text": "If you allow location, your position is rounded to about 1 km and sent to get a forecast. This happens by itself while you use the home screen or Bless UI's widgets: in most places at most every three hours, in northern Europe at most every half hour, and sooner if you travel to another place. As with any internet connection, the service also receives your IP address. Your name, account or phone model is not sent. The institute says that it keeps the IP address and coordinates in its logs ([terms](https://docs.api.met.no/doc/TermsOfService)) and that its weather sites keep IP addresses for up to 90 days ([privacy](https://www.met.no/en/About-us/privacy)). To stop this, turn off the location permission. Version 1.47 and older get the forecast in the same way from Open-Meteo."
+      },
+      {
+        "what": "District name",
+        "to": "Your phone's place name service (Google on most phones)",
+        "text": "To name your district next to the weather, your approximate location is looked up with the phone's own place name service."
+      },
+      {
+        "what": "Voice search",
+        "to": "Your phone's speech recognition service (Google on most phones)",
+        "text": "When you tap the microphone, your speech goes to this service to be turned into text. Bless UI does not record or store your voice; it only uses the resulting text to search. If you do not allow the microphone, or the phone has no such service, the phone's own voice search opens instead."
+      },
+      {
+        "what": "Search",
+        "to": "Your phone's web search app, or Google search in your browser",
+        "text": "If you choose the web result, or press the search key on the keyboard when nothing else was found, what you typed is handed to the app or page that opens. If you choose to search in settings, it is handed to your phone's Settings app. Otherwise it is not sent anywhere."
+      },
+      {
+        "what": "Purchase and rating",
+        "to": "Google Play",
+        "text": "Google Play takes the payment for Bless UI Pro; we never see your card, name or email address. The app asks Play for the price of Pro and whether it was bought, confirms the purchase, and keeps the answer on your phone. Google's payment component in the app may send Google technical details such as the phone model, language and country. Play's rating window is also shown by Google."
+      }
+    ],
+    "out_note": "These services have privacy policies of their own. Apart from them and the backup described below, Bless UI sends no data from your phone. We do not sell any of your data.",
+    "perms": [
+      {
+        "what": "Approximate location",
+        "text": "For the weather. Precise location is not requested."
+      },
+      {
+        "what": "Calendar",
+        "text": "Read to show your events in the clock and calendar widgets and on the small cards at the bottom of the home screen. It does not leave the phone."
+      },
+      {
+        "what": "Contacts",
+        "text": "Read to find people by name in search. It does not leave the phone."
+      },
+      {
+        "what": "Microphone",
+        "text": "Used only for voice search, when you tap it."
+      },
+      {
+        "what": "Notification access",
+        "text": "Read on the phone to show the song playing, what is going on (a timer, a call, directions), new notifications and the badges on icons. If you reply to a notification from its card or press one of its buttons, that goes to the app that sent it. What notifications say is not stored or sent to us; only the last song played, and when an app playing music or with something going on was last used, are kept on the phone."
+      },
+      {
+        "what": "Installed apps",
+        "text": "A home screen exists to show and open your apps, so it reads the list of installed ones and the shortcuts they offer. Shortcuts can contain the name of a chat or a person. None of this leaves the phone; only shortcuts you add to the home screen are kept, as part of your layout. This permission comes with installing and is not asked for; the others are optional."
+      }
+    ],
+    "kept": [
+      {
+        "what": "Your layout and settings",
+        "text": "Your home screen, folders, hidden apps, the names you gave apps, the cities you chose, appearance settings, and records the app needs to work (such as which tips you have seen and whether you have Pro). What you typed in the note and countdown widgets of older versions is also kept here."
+      },
+      {
+        "what": "Your app habits",
+        "text": "Which apps you open from Bless UI, how often, at which hours of the day and when last. This is used to bring forward the ones you use often and to point out the ones you have not opened for a long time. It does not access the phone's own usage records."
+      },
+      {
+        "what": "Your Bluetooth devices",
+        "text": "If you tell the app whether a connected device is a car or headphones, the device's name and your answer are kept. You can remove it from the list at any time."
+      },
+      {
+        "what": "Pictures you pick",
+        "text": "A copy of the wallpaper you choose in Bless UI and of the pictures you add to the photo widget."
+      },
+      {
+        "what": "Latest information",
+        "text": "The forecast, rounded position and district name of the last two places you were in (home and work, for example); and the title, artist and app of the last song played. Each is replaced by the next one."
+      }
+    ],
+    "more": [
+      {
+        "title": "Backup",
+        "text": "If Android's own backup is on, your layout, settings, app habits, the names of your Bluetooth devices and the copy of your wallpaper may be part of the device backup in your Google account; they may also be carried over when you transfer directly to a new phone. The weather, the last song and the pictures in the photo widget are not part of it. With the backup in Bless UI's settings you can save your layout and settings (including the names of your Bluetooth devices) as a file, in a place you choose; that file does not come to us. Uninstalling the app does not delete these backups: you can delete the one in your Google account from Google's backup settings, and the file you saved from where it is."
+      }
+    ]
+  }
+}
