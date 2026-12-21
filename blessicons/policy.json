@@ -1,6 +1,6 @@
 {
   "app": "Bless Icons",
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "contact": "batuhandeveci.bd@gmail.com",
   "common": [
     "deletion",
@@ -34,6 +34,11 @@
         "text": "Destek'e dokunursan e-posta uygulaman açılır; konu satırında uygulamanın adı ve sürümü yazar. Göndermeden önce değiştirebilirsin. Gönderirsen e-posta adresin ve yazdıkların bize ulaşır. Sen göndermedikçe hiçbir şey gitmez."
       },
       {
+        "what": "Simge isteği",
+        "to": "Bize, e-posta uygulaman ve Gmail üzerinden",
+        "text": "“E-postayla gönder”e dokunursan e-posta uygulaman, pakette olmayan uygulamalarının adları ve paket adlarıyla açılır. Listeyi göndermeden önce değiştirebilir ya da vazgeçebilirsin. Gönderirsen liste ve e-posta adresin bize ulaşır; yalnızca yeni simgeleri seçmek için kullanılır. Silinmesini aynı adresten isteyebilirsin. Sen göndermedikçe hiçbir şey gitmez."
+      },
+      {
         "what": "Kaydettiğin simgeler",
         "to": "Seçtiğin yere",
         "text": "Bir simgeyi PNG olarak kaydederken yerini telefonunun dosya seçicisinde sen belirlersin. Google Drive gibi bir bulut klasörü seçersen resmi o uygulama yükler ve onun koşulları geçerli olur. Dosyada yalnızca simgenin resmi vardır."
@@ -42,6 +47,11 @@
         "what": "Simge paketini uygulama",
         "to": "Telefonundaki ana ekran uygulaması",
         "text": "“Şimdi uygula”ya basarsan ana ekran uygulamana yalnızca bu paketin kimliği iletilir. Bu istek telefonun içinde kalır."
+      },
+      {
+        "what": "Satın alma",
+        "to": "Google Play",
+        "text": "Bless Icons'un ücretini Google Play alır; kart bilgini görmeyiz. Google bize satışın kaydını (sipariş numarası, tarih, ülke ve tutar gibi) gösterir. İade ve ödeme işlerini de Google yürütür; ayrıntılar [Google'ın gizlilik politikasında](https://policies.google.com/privacy) yazar."
       },
       {
         "what": "İndirme ve güncelleme",
@@ -57,7 +67,11 @@
       },
       {
         "what": "Ana ekran uygulaman",
-        "text": "“Paketi uygula” sayfası sana doğru adımları göstermek için hangi ana ekran uygulamasını kullandığına bakar. Samsung telefonlarda Good Lock'un kurulu olup olmadığını da kontrol eder. Bu bilgiler saklanmaz ve telefondan çıkmaz. Yüklü uygulamalarının listesini okumaz."
+        "text": "“Paketi uygula” sayfası sana doğru adımları göstermek için hangi ana ekran uygulamasını kullandığına bakar. Samsung telefonlarda Good Lock'un kurulu olup olmadığını da kontrol eder. Bu bilgiler saklanmaz ve telefondan çıkmaz."
+      },
+      {
+        "what": "Ana ekranındaki uygulamalar",
+        "text": "“Eksik simgeleri bildir” sayfasını açarsan, pakette simgesi olmayanları gösterebilmek için ana ekranda görünen uygulamalarının adlarını ve paket adlarını okur. Bunun için Android’in her uygulamaya açtığı başlatıcı listesini kullanır; ayrı bir izin istemez ve gizli uygulamaları göremez. Liste telefonda kalır, saklanmaz."
       }
     ],
     "kept": [
@@ -116,6 +130,11 @@
         "text": "If you tap Support, your email app opens with the app's name and version in the subject line. You can change it before sending. If you send it, your email address and what you wrote reach us. Nothing goes out unless you send it."
       },
       {
+        "what": "Icon request",
+        "to": "Us, through your email app and Gmail",
+        "text": "If you tap “Send by email”, your email app opens with the names and package names of your apps that the pack lacks. You can change the list or drop it before sending. If you send it, the list and your email address reach us and are used only to choose new icons. You can ask for it to be deleted at the same address. Nothing goes out unless you send it."
+      },
+      {
         "what": "Icons you save",
         "to": "The place you choose",
         "text": "When you save an icon as a PNG, you choose where in your phone's file picker. If you choose a cloud folder such as Google Drive, that app uploads the picture and its terms apply. The file contains only the picture of the icon."
@@ -124,6 +143,11 @@
         "what": "Applying the icon pack",
         "to": "The home screen app on your phone",
         "text": "If you tap “Apply now”, only the ID of this icon pack is passed to your home screen app. This request stays inside the phone."
+      },
+      {
+        "what": "Purchase",
+        "to": "Google Play",
+        "text": "Google Play takes the payment for Bless Icons; we never see your card details. Google shows us a record of the sale (such as the order number, date, country and amount). Google also handles refunds and payments; the details are in [Google's privacy policy](https://policies.google.com/privacy)."
       },
       {
         "what": "Download and updates",
@@ -139,7 +163,11 @@
       },
       {
         "what": "Your home screen app",
-        "text": "To show you the right steps, the “Apply the pack” page checks which home screen app you use and, on Samsung phones, whether Good Lock is installed. This is not stored and does not leave the phone. It does not read the list of your installed apps."
+        "text": "To show you the right steps, the “Apply the pack” page checks which home screen app you use and, on Samsung phones, whether Good Lock is installed. This is not stored and does not leave the phone."
+      },
+      {
+        "what": "The apps on your home screen",
+        "text": "If you open the “Request missing icons” page, it reads the names and package names of the apps your home screen shows, so it can list the ones the pack has no icon for. It uses the launcher list Android lets every app see; it asks for no permission and cannot see hidden apps. The list stays on the phone and is not stored."
       }
     ],
     "kept": [
