@@ -1,5 +1,5 @@
 {
-  "app": "Bless UI",
+  "app": "TinyBeak Launcher",
   "updated": "2026-12-19",
   "contact": "batuhandeveci.bd@gmail.com",
   "common": [
@@ -10,7 +10,7 @@
     "changes"
   ],
   "tr": {
-    "lead": "Bless UI, Android için bir ana ekran uygulamasıdır. Bir sunucumuz yoktur; hakkında bilgi toplamayız ve telefonundaki veriler bize gönderilmez. Bazı özellikler başka hizmetleri kullanır; hangileri olduğunu aşağıda bulabilirsin.",
+    "lead": "TinyBeak Launcher, Android için bir ana ekran uygulamasıdır. Bir sunucumuz yoktur; hakkında bilgi toplamayız ve telefonundaki veriler bize gönderilmez. Bazı özellikler başka hizmetleri kullanır; hangileri olduğunu aşağıda bulabilirsin.",
     "short": [
       [
         "Hesap yok",
@@ -33,7 +33,7 @@
       {
         "what": "Hava durumu",
         "to": "Norveç Meteoroloji Enstitüsü (MET Norway)",
-        "text": "Konum iznini verirsen konumun yaklaşık 1 km'ye yuvarlanır ve hava tahmini almak için gönderilir. Bu, ana ekranı ya da Bless UI widget'larını kullandığın sürece kendiliğinden, çoğu yerde en çok üç saatte bir, Kuzey Avrupa'da en çok yarım saatte bir yapılır; başka bir yere gidersen daha erken. Her internet bağlantısında olduğu gibi IP adresin de servise ulaşır. Adın, hesabın ya da telefonunun modeli gönderilmez. Enstitü, IP adresini ve koordinatı kayıtlarında tuttuğunu ([şartlar](https://docs.api.met.no/doc/TermsOfService)), hava durumu sitelerinde IP adreslerini en çok 90 gün sakladığını ([gizlilik](https://www.met.no/en/About-us/privacy)) belirtiyor. Durdurmak için konum iznini kapatman yeterlidir. 1.47 ve daha eski sürümler tahmini aynı şekilde Open-Meteo'dan alır."
+        "text": "Konum iznini verirsen konumun yaklaşık 1 km'ye yuvarlanır ve hava tahmini almak için gönderilir. Bu, ana ekranı ya da TinyBeak Launcher widget'larını kullandığın sürece kendiliğinden, çoğu yerde en çok üç saatte bir, Kuzey Avrupa'da en çok yarım saatte bir yapılır; başka bir yere gidersen daha erken. Her internet bağlantısında olduğu gibi IP adresin de servise ulaşır. Adın, hesabın ya da telefonunun modeli gönderilmez. Enstitü, IP adresini ve koordinatı kayıtlarında tuttuğunu ([şartlar](https://docs.api.met.no/doc/TermsOfService)), hava durumu sitelerinde IP adreslerini en çok 90 gün sakladığını ([gizlilik](https://www.met.no/en/About-us/privacy)) belirtiyor. Durdurmak için konum iznini kapatman yeterlidir. 1.47 ve daha eski sürümler tahmini aynı şekilde Open-Meteo'dan alır."
       },
       {
         "what": "İlçe adı",
@@ -43,7 +43,7 @@
       {
         "what": "Sesli arama",
         "to": "Telefonunun konuşma tanıma hizmeti (çoğu telefonda Google)",
-        "text": "Mikrofona dokunduğunda konuşman yazıya çevrilmek üzere bu hizmete gider. Bless UI sesini kaydetmez ve saklamaz; yalnızca çıkan yazıyı aramada kullanır. Mikrofon iznini vermezsen ya da telefonunda bu hizmet yoksa telefonunun kendi sesli araması açılır."
+        "text": "Mikrofona dokunduğunda konuşman yazıya çevrilmek üzere bu hizmete gider. TinyBeak Launcher sesini kaydetmez ve saklamaz; yalnızca çıkan yazıyı aramada kullanır. Mikrofon iznini vermezsen ya da telefonunda bu hizmet yoksa telefonunun kendi sesli araması açılır."
       },
       {
         "what": "Arama",
@@ -53,10 +53,10 @@
       {
         "what": "Satın alma ve puanlama",
         "to": "Google Play",
-        "text": "Bless UI Pro'nun ödemesini Google Play alır; kart bilgini, adını ya da e-postanı görmeyiz. Uygulama Play'e Pro'nun fiyatını ve alınıp alınmadığını sorar, satın almayı onaylar ve cevabı telefonunda tutar. Google'ın uygulamadaki ödeme bileşeni, telefon modeli, dil ve ülke gibi teknik bilgileri Google'a gönderebilir. Play'in puanlama penceresini de Google gösterir."
+        "text": "TinyBeak Pro'nun ödemesini Google Play alır; kart bilgini, adını ya da e-postanı görmeyiz. Uygulama Play'e Pro'nun fiyatını ve alınıp alınmadığını sorar, satın almayı onaylar ve cevabı telefonunda tutar. Google'ın uygulamadaki ödeme bileşeni, telefon modeli, dil ve ülke gibi teknik bilgileri Google'a gönderebilir. Play'in puanlama penceresini de Google gösterir."
       }
     ],
-    "out_note": "Bu hizmetlerin kendi gizlilik politikaları geçerlidir. Bunların ve aşağıda anlatılan yedeklemenin dışında Bless UI telefonundan veri göndermez. Hiçbir verini satmayız.",
+    "out_note": "Bu hizmetlerin kendi gizlilik politikaları geçerlidir. Bunların ve aşağıda anlatılan yedeklemenin dışında TinyBeak Launcher telefonundan veri göndermez. Hiçbir verini satmayız.",
     "perms": [
       {
         "what": "Yaklaşık konum",
@@ -90,7 +90,7 @@
       },
       {
         "what": "Uygulama alışkanlıkların",
-        "text": "Bless UI'dan hangi uygulamaları, ne sıklıkta, günün hangi saatlerinde ve en son ne zaman açtığın. Sık kullandıklarını öne çıkarmak ve uzun süredir açmadıklarını göstermek için. Telefonun genel kullanım kayıtlarına erişmez."
+        "text": "TinyBeak Launcher'dan hangi uygulamaları, ne sıklıkta, günün hangi saatlerinde ve en son ne zaman açtığın. Sık kullandıklarını öne çıkarmak ve uzun süredir açmadıklarını göstermek için. Telefonun genel kullanım kayıtlarına erişmez."
       },
       {
         "what": "Bluetooth cihazların",
@@ -98,7 +98,7 @@
       },
       {
         "what": "Seçtiğin resimler",
-        "text": "Bless UI içinden seçtiğin duvar kağıdının ve fotoğraf widget'ına eklediğin resimlerin birer kopyası."
+        "text": "TinyBeak Launcher içinden seçtiğin duvar kağıdının ve fotoğraf widget'ına eklediğin resimlerin birer kopyası."
       },
       {
         "what": "Son bilgiler",
@@ -108,12 +108,12 @@
     "more": [
       {
         "title": "Yedekleme",
-        "text": "Android'in kendi yedeklemesi açıksa düzenin, ayarların, uygulama alışkanlıkların, Bluetooth cihazlarının adları ve duvar kağıdının kopyası Google hesabındaki cihaz yedeğine girebilir; yeni bir telefona doğrudan aktarımda da taşınabilir. Hava durumu, son şarkı ve fotoğraf widget'ındaki resimler bu yedeğe girmez. Bless UI ayarlarındaki yedekle düzenini ve ayarlarını (Bluetooth cihazlarının adları dahil) kendi seçtiğin yere bir dosya olarak kaydedebilirsin; bu dosya bize gelmez. Uygulamayı kaldırmak bu yedekleri silmez: Google hesabındaki yedeği Google'ın yedekleme ayarlarından, kaydettiğin dosyayı da bulunduğu yerden silebilirsin."
+        "text": "Android'in kendi yedeklemesi açıksa düzenin, ayarların, uygulama alışkanlıkların, Bluetooth cihazlarının adları ve duvar kağıdının kopyası Google hesabındaki cihaz yedeğine girebilir; yeni bir telefona doğrudan aktarımda da taşınabilir. Hava durumu, son şarkı ve fotoğraf widget'ındaki resimler bu yedeğe girmez. TinyBeak Launcher ayarlarındaki yedekle düzenini ve ayarlarını (Bluetooth cihazlarının adları dahil) kendi seçtiğin yere bir dosya olarak kaydedebilirsin; bu dosya bize gelmez. Uygulamayı kaldırmak bu yedekleri silmez: Google hesabındaki yedeği Google'ın yedekleme ayarlarından, kaydettiğin dosyayı da bulunduğu yerden silebilirsin."
       }
     ]
   },
   "en": {
-    "lead": "Bless UI is a home screen app for Android. We run no servers, we do not collect information about you, and the data on your phone is not sent to us. Some features use other services, which are listed below.",
+    "lead": "TinyBeak Launcher is a home screen app for Android. We run no servers, we do not collect information about you, and the data on your phone is not sent to us. Some features use other services, which are listed below.",
     "short": [
       [
         "No account",
@@ -136,7 +136,7 @@
       {
         "what": "Weather",
         "to": "The Norwegian Meteorological Institute (MET Norway)",
-        "text": "If you allow location, your position is rounded to about 1 km and sent to get a forecast. This happens by itself while you use the home screen or Bless UI's widgets: in most places at most every three hours, in northern Europe at most every half hour, and sooner if you travel to another place. As with any internet connection, the service also receives your IP address. Your name, account or phone model is not sent. The institute says that it keeps the IP address and coordinates in its logs ([terms](https://docs.api.met.no/doc/TermsOfService)) and that its weather sites keep IP addresses for up to 90 days ([privacy](https://www.met.no/en/About-us/privacy)). To stop this, turn off the location permission. Version 1.47 and older get the forecast in the same way from Open-Meteo."
+        "text": "If you allow location, your position is rounded to about 1 km and sent to get a forecast. This happens by itself while you use the home screen or TinyBeak Launcher's widgets: in most places at most every three hours, in northern Europe at most every half hour, and sooner if you travel to another place. As with any internet connection, the service also receives your IP address. Your name, account or phone model is not sent. The institute says that it keeps the IP address and coordinates in its logs ([terms](https://docs.api.met.no/doc/TermsOfService)) and that its weather sites keep IP addresses for up to 90 days ([privacy](https://www.met.no/en/About-us/privacy)). To stop this, turn off the location permission. Version 1.47 and older get the forecast in the same way from Open-Meteo."
       },
       {
         "what": "District name",
@@ -146,7 +146,7 @@
       {
         "what": "Voice search",
         "to": "Your phone's speech recognition service (Google on most phones)",
-        "text": "When you tap the microphone, your speech goes to this service to be turned into text. Bless UI does not record or store your voice; it only uses the resulting text to search. If you do not allow the microphone, or the phone has no such service, the phone's own voice search opens instead."
+        "text": "When you tap the microphone, your speech goes to this service to be turned into text. TinyBeak Launcher does not record or store your voice; it only uses the resulting text to search. If you do not allow the microphone, or the phone has no such service, the phone's own voice search opens instead."
       },
       {
         "what": "Search",
@@ -156,10 +156,10 @@
       {
         "what": "Purchase and rating",
         "to": "Google Play",
-        "text": "Google Play takes the payment for Bless UI Pro; we never see your card, name or email address. The app asks Play for the price of Pro and whether it was bought, confirms the purchase, and keeps the answer on your phone. Google's payment component in the app may send Google technical details such as the phone model, language and country. Play's rating window is also shown by Google."
+        "text": "Google Play takes the payment for TinyBeak Pro; we never see your card, name or email address. The app asks Play for the price of Pro and whether it was bought, confirms the purchase, and keeps the answer on your phone. Google's payment component in the app may send Google technical details such as the phone model, language and country. Play's rating window is also shown by Google."
       }
     ],
-    "out_note": "These services have privacy policies of their own. Apart from them and the backup described below, Bless UI sends no data from your phone. We do not sell any of your data.",
+    "out_note": "These services have privacy policies of their own. Apart from them and the backup described below, TinyBeak Launcher sends no data from your phone. We do not sell any of your data.",
     "perms": [
       {
         "what": "Approximate location",
@@ -193,7 +193,7 @@
       },
       {
         "what": "Your app habits",
-        "text": "Which apps you open from Bless UI, how often, at which hours of the day and when last. This is used to bring forward the ones you use often and to point out the ones you have not opened for a long time. It does not access the phone's own usage records."
+        "text": "Which apps you open from TinyBeak Launcher, how often, at which hours of the day and when last. This is used to bring forward the ones you use often and to point out the ones you have not opened for a long time. It does not access the phone's own usage records."
       },
       {
         "what": "Your Bluetooth devices",
@@ -201,7 +201,7 @@
       },
       {
         "what": "Pictures you pick",
-        "text": "A copy of the wallpaper you choose in Bless UI and of the pictures you add to the photo widget."
+        "text": "A copy of the wallpaper you choose in TinyBeak Launcher and of the pictures you add to the photo widget."
       },
       {
         "what": "Latest information",
@@ -211,7 +211,7 @@
     "more": [
       {
         "title": "Backup",
-        "text": "If Android's own backup is on, your layout, settings, app habits, the names of your Bluetooth devices and the copy of your wallpaper may be part of the device backup in your Google account; they may also be carried over when you transfer directly to a new phone. The weather, the last song and the pictures in the photo widget are not part of it. With the backup in Bless UI's settings you can save your layout and settings (including the names of your Bluetooth devices) as a file, in a place you choose; that file does not come to us. Uninstalling the app does not delete these backups: you can delete the one in your Google account from Google's backup settings, and the file you saved from where it is."
+        "text": "If Android's own backup is on, your layout, settings, app habits, the names of your Bluetooth devices and the copy of your wallpaper may be part of the device backup in your Google account; they may also be carried over when you transfer directly to a new phone. The weather, the last song and the pictures in the photo widget are not part of it. With the backup in TinyBeak Launcher's settings you can save your layout and settings (including the names of your Bluetooth devices) as a file, in a place you choose; that file does not come to us. Uninstalling the app does not delete these backups: you can delete the one in your Google account from Google's backup settings, and the file you saved from where it is."
       }
     ]
   }
