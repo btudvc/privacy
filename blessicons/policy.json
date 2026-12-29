@@ -1,6 +1,6 @@
 {
-  "app": "Bless Icons",
-  "updated": "2026-12-21",
+  "app": "TinyBeak Icons",
+  "updated": "2026-12-29",
   "contact": "batuhandeveci.bd@gmail.com",
   "common": [
     "deletion",
@@ -8,7 +8,7 @@
     "changes"
   ],
   "tr": {
-    "lead": "Bless Icons, Android için bir simge paketidir. İnternet izni yoktur, bu yüzden kendi başına hiçbir yere veri gönderemez. Bir sunucumuz yoktur ve hakkında bilgi toplamayız.",
+    "lead": "TinyBeak Icons, Android için bir simge paketidir. İnternet izni yoktur, bu yüzden kendi başına hiçbir yere veri gönderemez. Bir sunucumuz yoktur ve hakkında bilgi toplamayız.",
     "short": [
       [
         "Hesap yok",
@@ -51,7 +51,7 @@
       {
         "what": "Satın alma",
         "to": "Google Play",
-        "text": "Bless Icons'un ücretini Google Play alır; kart bilgini görmeyiz. Google bize satışın kaydını (sipariş numarası, tarih, ülke ve tutar gibi) gösterir. İade ve ödeme işlerini de Google yürütür; ayrıntılar [Google'ın gizlilik politikasında](https://policies.google.com/privacy) yazar."
+        "text": "TinyBeak Icons'un ücretini Google Play alır; kart bilgini görmeyiz. Google bize satışın kaydını (sipariş numarası, tarih, ülke ve tutar gibi) gösterir. İade ve ödeme işlerini de Google yürütür; ayrıntılar [Google'ın gizlilik politikasında](https://policies.google.com/privacy) yazar."
       },
       {
         "what": "İndirme ve güncelleme",
@@ -63,7 +63,7 @@
     "perms": [
       {
         "what": "İzin yok",
-        "text": "Bless Icons hiçbir Android izni istemez. Simgelerin hepsi uygulamanın içindedir, bu yüzden internete de ihtiyacı yoktur."
+        "text": "TinyBeak Icons hiçbir Android izni istemez. Simgelerin hepsi uygulamanın içindedir, bu yüzden internete de ihtiyacı yoktur."
       },
       {
         "what": "Ana ekran uygulaman",
@@ -104,7 +104,7 @@
     ]
   },
   "en": {
-    "lead": "Bless Icons is an icon pack for Android. It has no internet permission, so it cannot send data anywhere by itself. We run no servers and do not collect information about you.",
+    "lead": "TinyBeak Icons is an icon pack for Android. It has no internet permission, so it cannot send data anywhere by itself. We run no servers and do not collect information about you.",
     "short": [
       [
         "No account",
@@ -147,7 +147,7 @@
       {
         "what": "Purchase",
         "to": "Google Play",
-        "text": "Google Play takes the payment for Bless Icons; we never see your card details. Google shows us a record of the sale (such as the order number, date, country and amount). Google also handles refunds and payments; the details are in [Google's privacy policy](https://policies.google.com/privacy)."
+        "text": "Google Play takes the payment for TinyBeak Icons; we never see your card details. Google shows us a record of the sale (such as the order number, date, country and amount). Google also handles refunds and payments; the details are in [Google's privacy policy](https://policies.google.com/privacy)."
       },
       {
         "what": "Download and updates",
@@ -159,7 +159,7 @@
     "perms": [
       {
         "what": "No permissions",
-        "text": "Bless Icons does not ask for any Android permission. All the icons are inside the app, so it does not need the internet either."
+        "text": "TinyBeak Icons does not ask for any Android permission. All the icons are inside the app, so it does not need the internet either."
       },
       {
         "what": "Your home screen app",
